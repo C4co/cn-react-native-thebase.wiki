@@ -1,4 +1,4 @@
-## Install
+## Javascript
 ```
 npm install cn-react-native-thebase styled-components
 ```
