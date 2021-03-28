@@ -1,4 +1,4 @@
-# Buttons
+## Import
 
 ```jsx
 import { Button } from "cn-react-native-thebase"
