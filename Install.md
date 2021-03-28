@@ -12,7 +12,7 @@ npm install --save-dev @types/styled-components-react-native
 ```
 
 ## First step
-Wrap aplication with <ThemeProvider/> from styled-components
+Wrap aplication with ```<ThemeProvider/>``` from styled-components
 
 ```jsx
 import React from "react"
